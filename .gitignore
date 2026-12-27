@@ -1,0 +1,64 @@
+
+# =========================
+# Environment variables / Secrets
+# =========================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+
+# =========================
+# Python / Django
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.sqlite3
+db.sqlite3
+*.log
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Django generated files
+staticfiles/
+media/
+local_settings.py
+
+# =========================
+# React / Node
+# =========================
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Operating system
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Testing / Temporary files
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
